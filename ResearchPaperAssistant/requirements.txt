@@ -1,0 +1,5 @@
+streamlit
+pypdf
+ollama
+
+streamlit run app.py
